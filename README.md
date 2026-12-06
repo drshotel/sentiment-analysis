@@ -11,6 +11,10 @@ A Natural Language Processing model that classifies the sentiment of movie revie
 
 ## Technologies
 
+- VS Code with the Jupyter extension
 - Python
 - Pandas
 - SpaCy
+- Scikit-Learn
+- Joblib
+- Python standard library (re for regular expressions)
